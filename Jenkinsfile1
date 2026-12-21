@@ -12,7 +12,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 slackSend(
-                    channel: 'C0CTYTWLSPR',
+                    channel: 'C0CUGD0QGGZ',
                     color: '#439FE0',
                     message: """*STARTED:* Job `${env.JOB_NAME}`
 [#${env.BUILD_NUMBER}] has started.
@@ -59,7 +59,7 @@ pipeline {
     post {
         success {
             slackSend(
-                channel: 'C0CTYTWLSPR',
+                channel: 'C0CUGD0QGGZ',
                 color: 'good',
                 message: """*SUCCESS:* Job `${env.JOB_NAME}`
 [#${env.BUILD_NUMBER}] built and ran successfully.
@@ -69,7 +69,7 @@ pipeline {
 
         failure {
             slackSend(
-                channel: 'C0CTYTWLSPR',
+                channel: 'C0CUGD0QGGZ',
                 color: 'danger',
                 message: """*FAILURE:* Job `${env.JOB_NAME}`
 [#${env.BUILD_NUMBER}] failed.
@@ -79,7 +79,7 @@ pipeline {
 
         unstable {
             slackSend(
-                channel: 'C0CTYTWLSPR',
+                channel: 'C0CUGD0QGGZ',
                 color: 'warning',
                 message: """*UNSTABLE:* Job `${env.JOB_NAME}`
 [#${env.BUILD_NUMBER}] finished with test warnings or failures.
